@@ -395,7 +395,7 @@ export function createObservationStore(deps: ObservationStoreDeps): ObservationS
       const timestamp = now();
 
       const obs: Observation = {
-        id: id as string,
+        id,
         entryId,
         patternId,
         pattern: raw.pattern,

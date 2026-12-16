@@ -11,9 +11,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@earendil-works/pi-agent-core": "^0.75.1",
-    "@earendil-works/pi-ai": "^0.75.1",
-    "@earendil-works/pi-coding-agent": "^0.75.1",
+    "@earendil-works/pi-coding-agent": "^0.79.0",
     "@ink-mirror/shared": "workspace:*",
     "hono": "^4.0.0",
     "yaml": "2.9.0"

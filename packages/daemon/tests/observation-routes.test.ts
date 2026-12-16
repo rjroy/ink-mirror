@@ -30,7 +30,7 @@ function mockObservationStore(observations: Observation[] = []): ObservationStor
       return [...obsMap.values()];
     },
     async get(id) {
-      return obsMap.get(id as string);
+      return obsMap.get(id);
     },
     async reassignPattern() {
       throw new Error("not implemented in mock");
