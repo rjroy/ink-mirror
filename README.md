@@ -6,7 +6,7 @@ A writing self-awareness tool. Write journal entries, receive observations about
 
 ### Prerequisites
 
-- [Bun](https://bun.sh) v1.2+
+- [Bun](https://bun.sh) v1.4+ (required for the lockfile's scoped dependency overrides)
 - Claude authentication (the daemon uses the [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk), which supports API keys, OAuth, and other auth methods)
 
 ### Development

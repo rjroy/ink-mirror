@@ -26,7 +26,7 @@ function setByPath(obj: Record<string, unknown>, path: string, value: number): v
 /** A snapshot with one linkable metric forced to a controlled value. */
 function makeSnapshot(entryId: string, date: string, metricKey: LinkableMetricKey, value: number): MetricSnapshot {
   const metrics = computeEntryMetrics("Filler entry text used only as a metrics carrier.");
-  setByPath(metrics as unknown as Record<string, unknown>, LINKABLE_METRIC_REGISTRY[metricKey], value);
+  setByPath(metrics, LINKABLE_METRIC_REGISTRY[metricKey], value);
   return { entryId, date, metrics, schemaVersion: 1 };
 }
 

@@ -55,7 +55,7 @@ function makeSnapshot(
   value: number,
 ): MetricSnapshot {
   const metrics = computeEntryMetrics("Filler entry text used only as a metrics carrier.");
-  setByPath(metrics as unknown as Record<string, unknown>, LINKABLE_METRIC_REGISTRY[metricKey], value);
+  setByPath(metrics, LINKABLE_METRIC_REGISTRY[metricKey], value);
   return { entryId, date, metrics, schemaVersion: 1 };
 }
 

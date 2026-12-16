@@ -137,7 +137,7 @@ export function createEntryStore(deps: EntryStoreDeps): EntryStore {
       }
 
       const entry: Entry = {
-        id: id as string,
+        id,
         date: dateStr,
         ...(title ? { title } : {}),
         body,
